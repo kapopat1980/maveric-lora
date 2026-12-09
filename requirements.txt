@@ -1,0 +1,21 @@
+torch>=2.3
+transformers==4.46.3
+peft==0.13.2
+accelerate>=0.34
+bitsandbytes>=0.43        # QLoRA baseline (CUDA only)
+datasets>=2.20,<4
+sentencepiece>=0.2
+tiktoken>=0.7
+regex>=2024.5
+gensim>=4.3               # FOCUS-style auxiliary fastText
+pynvml>=11.5              # energy counter
+numpy
+scipy>=1.11
+scikit-learn>=1.4
+pandas
+matplotlib
+umap-learn                # optional embedding plots
+pyyaml
+huggingface_hub
+protobuf
+pytest
