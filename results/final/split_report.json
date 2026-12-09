@@ -1,0 +1,12 @@
+{
+ "source": "ai4bharat/sangraha verified/guj",
+ "shards": 2,
+ "docs": 298956,
+ "lines": {
+  "gu_held.txt": 20018,
+  "gu_stats_sample.txt": 300002,
+  "gu_cpt.txt": 600008,
+  "gu_cand.txt": 1000000
+ },
+ "decontaminated_lines": 23
+}

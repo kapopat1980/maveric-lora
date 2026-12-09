@@ -1,0 +1,116 @@
+{
+ "headline": {
+  "train": {
+   "n": 5269,
+   "mean_words": 17.646612260390967,
+   "labels": {
+    "entertainment": 2324,
+    "business": 1867,
+    "tech": 1078
+   }
+  },
+  "validation": {
+   "n": 659,
+   "mean_words": 17.70257966616085,
+   "labels": {
+    "business": 238,
+    "entertainment": 293,
+    "tech": 128
+   }
+  },
+  "test": {
+   "n": 659,
+   "mean_words": 17.606980273141122,
+   "labels": {
+    "business": 226,
+    "entertainment": 288,
+    "tech": 145
+   }
+  }
+ },
+ "sentiment": {
+  "train": {
+   "n": 124,
+   "mean_words": 30.75,
+   "labels": {
+    "હકારાત્મક": 62,
+    "નકારાત્મક": 62
+   }
+  },
+  "validation": {
+   "n": 32,
+   "mean_words": 31.125,
+   "labels": {
+    "નકારાત્મક": 19,
+    "હકારાત્મક": 13
+   }
+  },
+  "test": {
+   "n": 998,
+   "mean_words": 30.034068136272545,
+   "labels": {
+    "નકારાત્મક": 492,
+    "હકારાત્મક": 506
+   }
+  }
+ },
+ "xnli": {
+  "train": {
+   "n": 392702,
+   "mean_words": 32.60007333805277,
+   "labels": {
+    "તટસ્થ": 130900,
+    "અનુસરણ": 130899,
+    "વિરોધાભાસ": 130903
+   }
+  },
+  "validation": {
+   "n": 2490,
+   "mean_words": 30.659036144578312,
+   "labels": {
+    "તટસ્થ": 830,
+    "વિરોધાભાસ": 830,
+    "અનુસરણ": 830
+   }
+  },
+  "test": {
+   "n": 5010,
+   "mean_words": 30.812774451097805,
+   "labels": {
+    "વિરોધાભાસ": 1670,
+    "અનુસરણ": 1670,
+    "તટસ્થ": 1670
+   }
+  }
+ },
+ "qa": {
+  "train": {
+   "n": 638,
+   "mean_words": 166.3949843260188,
+   "labels": null
+  },
+  "validation": {
+   "n": 130,
+   "mean_words": 164.84615384615384,
+   "labels": null
+  },
+  "test": {
+   "n": 505,
+   "mean_words": 177.66534653465345,
+   "labels": null
+  }
+ },
+ "corpora": {
+  "source": "ai4bharat/sangraha verified/guj",
+  "shards": 2,
+  "docs": 298956,
+  "lines": {
+   "gu_held.txt": 20018,
+   "gu_stats_sample.txt": 300002,
+   "gu_cpt.txt": 600008,
+   "gu_cand.txt": 1000000
+  },
+  "decontaminated_lines": 23
+ },
+ "errors": {}
+}

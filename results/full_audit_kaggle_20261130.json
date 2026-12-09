@@ -1,0 +1,118 @@
+{
+ "source": "Kaggle log 2026-11-30 (cell 8, audit/fertility_audit.py)",
+ "corpus": {
+  "lines": 20018,
+  "words": 1038813,
+  "aksharas": 1601764
+ },
+ "results": [
+  {
+   "model": "Qwen/Qwen2.5-0.5B",
+   "gu": {
+    "fertility": 8.4,
+    "cpt": 0.69,
+    "bfr": 0.858,
+    "asr": 1.0,
+    "tokens": 8728206
+   },
+   "devanagari_image": {
+    "fertility": 5.44,
+    "cpt": 1.06,
+    "bfr": 0.533,
+    "asr": 1.0,
+    "tokens": 5655335
+   }
+  },
+  {
+   "model": "Qwen/Qwen2.5-1.5B",
+   "gu": {
+    "fertility": 8.4,
+    "cpt": 0.69,
+    "bfr": 0.858,
+    "asr": 1.0,
+    "tokens": 8728206
+   },
+   "devanagari_image": {
+    "fertility": 5.44,
+    "cpt": 1.06,
+    "bfr": 0.533,
+    "asr": 1.0,
+    "tokens": 5655335
+   }
+  },
+  {
+   "model": "meta-llama/Llama-3.2-1B",
+   "gu": {
+    "fertility": 9.37,
+    "cpt": 0.62,
+    "bfr": 0.98,
+    "asr": 1.0,
+    "tokens": 9737361
+   },
+   "devanagari_image": {
+    "fertility": 3.24,
+    "cpt": 1.78,
+    "bfr": 0.026,
+    "asr": 1.0,
+    "tokens": 3370850
+   }
+  },
+  {
+   "model": "meta-llama/Llama-3.2-3B",
+   "gu": {
+    "fertility": 9.37,
+    "cpt": 0.62,
+    "bfr": 0.98,
+    "asr": 1.0,
+    "tokens": 9737361
+   },
+   "devanagari_image": {
+    "fertility": 3.24,
+    "cpt": 1.78,
+    "bfr": 0.026,
+    "asr": 1.0,
+    "tokens": 3370850
+   }
+  },
+  {
+   "model": "HuggingFaceTB/SmolLM2-1.7B",
+   "gu": {
+    "fertility": 14.93,
+    "cpt": 0.39,
+    "bfr": 0.923,
+    "asr": 1.0,
+    "tokens": 15511539
+   },
+   "devanagari_image": {
+    "fertility": 6.34,
+    "cpt": 0.91,
+    "bfr": 0.486,
+    "asr": 1.0,
+    "tokens": 6589099
+   }
+  },
+  {
+   "model": "google/gemma-2-2b",
+   "gu": {
+    "fertility": 3.72,
+    "cpt": 1.56,
+    "bfr": 0.0,
+    "asr": 0.561,
+    "tokens": 3862467
+   },
+   "devanagari_image": {
+    "fertility": 2.89,
+    "cpt": 2.0,
+    "bfr": 0.0,
+    "asr": 0.407,
+    "tokens": 3007208
+   }
+  }
+ ],
+ "vocab_K8000_qwen": {
+  "base_fertility": 8.402,
+  "fertility": 3.023,
+  "reduction": 0.64,
+  "candidates": 28836
+ }
+}

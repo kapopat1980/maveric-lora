@@ -1,0 +1,38 @@
+{
+ "llama3": {
+  "gujarati": {
+   "tokens_with_script": 0,
+   "with_letter_plus_mark": 0,
+   "max_len_chars": 0
+  },
+  "devanagari": {
+   "tokens_with_script": 1012,
+   "with_letter_plus_mark": 0,
+   "max_len_chars": 4
+  }
+ },
+ "qwen2": {
+  "gujarati": {
+   "tokens_with_script": 16,
+   "with_letter_plus_mark": 0,
+   "max_len_chars": 1
+  },
+  "devanagari": {
+   "tokens_with_script": 67,
+   "with_letter_plus_mark": 0,
+   "max_len_chars": 2
+  }
+ },
+ "gemma": {
+  "gujarati": {
+   "tokens_with_script": 160,
+   "with_letter_plus_mark": 50,
+   "max_len_chars": 3
+  },
+  "devanagari": {
+   "tokens_with_script": 1516,
+   "with_letter_plus_mark": 1044,
+   "max_len_chars": 12
+  }
+ }
+}
