@@ -1,0 +1,40 @@
+# Experiment grid for MAVERIC-LoRA (Section 5). Every result cell in the manuscript
+# carries the experiment-id that produces it: [[RESULT_PENDING: <id>]].
+hardware: "1 x NVIDIA A100 80GB (report exact device, driver, CUDA, PyTorch versions from env_report.json)"
+seeds: [13, 21, 42, 87, 101]
+models:
+  qwen0.5b:  {hf: Qwen/Qwen2.5-0.5B,  revision: main, tied: true}
+  qwen1.5b:  {hf: Qwen/Qwen2.5-1.5B,  revision: main, tied: true}
+  llama1b:   {hf: meta-llama/Llama-3.2-1B, revision: main, tied: true}
+  llama3b:   {hf: meta-llama/Llama-3.2-3B, revision: main, tied: true}
+  gemma2b:   {hf: google/gemma-2-2b, revision: main, tied: true}
+  smol1.7b:  {hf: HuggingFaceTB/SmolLM2-1.7B, revision: effd688a12921b4cc83e3312b6feb579f70f9c71, tied: true}
+ceiling:
+  qwen7b:    {hf: Qwen/Qwen2.5-7B, methods: [lora]}
+tasks: [headline, sentiment, xnli, qa]
+methods:
+  zero_shot: {}
+  few_shot:  {shots: 4}
+  full:      {models: [qwen0.5b], lr: 2.0e-5}
+  lora:      {r: 16}
+  lora_cpt:  {r: 16, cpt_tokens: CPT_MATCHED}      # same Gujarati text as MAVERIC stage 1
+  qlora:     {r: 16}
+  dora:      {r: 16}
+  adalora:   {r: 16}
+  vx_random: {r: 16, K: 8000, cpt_tokens: 100000000, beta: 0, gamma: 0}
+  vx_mean:   {r: 16, K: 8000, cpt_tokens: 100000000, beta: 0, gamma: 0}
+  vx_focus:  {r: 16, K: 8000, cpt_tokens: 100000000, beta: 0, gamma: 0}
+  maveric:   {r: 16, K: 8000, alpha: 0.5, beta: 1.0e-3, gamma: 0.5, lam: 0.5, mu: 1.0, cpt_tokens: 100000000}
+encoders: {muril: google/muril-base-cased, indicbert2: ai4bharat/IndicBERTv2-MLM-only, xlmr: FacebookAI/xlm-roberta-large}
+ablations:   # model qwen1.5b and llama1b, all tasks, 5 seeds
+  noB:   {no_B: true}
+  noC:   {lam: 0.0}
+  alpha1: {alpha: 1.0}
+  randinit: {method: vx_random, beta: 1.0e-3, gamma: 0.5}
+  beta0: {beta: 0.0}
+  noCPT: {cpt_tokens: 0}
+sweeps:      # model qwen1.5b, tasks headline+qa, 3 seeds
+  K: [2000, 4000, 8000, 16000]
+  r: [4, 8, 16, 32]
+  alpha: [0.0, 0.25, 0.5, 0.75, 1.0]
+  cpt_tokens: [0, 50000000, 100000000, 200000000]
