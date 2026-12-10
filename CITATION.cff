@@ -13,6 +13,8 @@ authors:
     email: "kapopat@gmail.com"
     orcid: "https://orcid.org/0000-0002-3818-3717"
 version: 1.0.0
+doi: "10.5281/zenodo.25015840"
+repository-code: "https://github.com/kapopat1980/maveric-lora"
 date-released: "2026-12-09"
 license: MIT
 keywords:
@@ -29,6 +31,5 @@ preferred-citation:
       given-names: "Dimple"
     - family-names: "Popat"
       given-names: "Kalpesh"
-  journal: "Computer Speech & Language"
   year: 2026
   status: submitted

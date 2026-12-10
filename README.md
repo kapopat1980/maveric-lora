@@ -1,9 +1,11 @@
 # MAVERIC-LoRA: Gujarati vocabulary extension for small language models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25015840.svg)](https://doi.org/10.5281/zenodo.25015840)
+
 Code, Kaggle notebook, per-run logs and analysis scripts for the article
 
 > Dimple Thakar and Kalpesh Popat. *Accuracy–Efficiency Trade-offs of Akshara-Safe, Morphology-Aware
-> Vocabulary Extension for Gujarati Small Language Models.* Submitted to *Computer Speech & Language*, 2026.
+> Vocabulary Extension for Gujarati Small Language Models.* Manuscript submitted for publication, 2026.
 
 MAVERIC-LoRA (Morphology-Aware Vocabulary Extension with cRoss-script Initialisation and Coupled LoRA)
 adds Gujarati tokens to a small language model and adapts it with LoRA. It has six components:
@@ -99,7 +101,7 @@ GEMMA_SPM=/path/to/gemma/tokenizer.model PYTHONPATH=src pytest -q tests/test_smo
 ## Citation
 
 See `CITATION.cff`. Please cite the article once it is published, and the archived release:
-DOI [10.5281/zenodo.TO-BE-ASSIGNED](https://doi.org/10.5281/zenodo.TO-BE-ASSIGNED).
+DOI [10.5281/zenodo.25015840](https://doi.org/10.5281/zenodo.25015840).
 
 ## Contact
 
